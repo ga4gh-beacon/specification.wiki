@@ -1,1 +1,2 @@
-Welcome to the beacon-team wiki!
+Table of contents
+- [Resources](https://github.com/ga4gh/beacon-team/wiki/Resources)
