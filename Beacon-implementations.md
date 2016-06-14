@@ -1,0 +1,14 @@
+# Java
+- Java beacon development kit: https://github.com/mcupak/beacon-java
+
+# Python
+- Simple beacon implementation on top of GA4GH variants API with OpenID Connect support: https://github.com/Genecloud/simplebeacon
+- UCSC beacon implementation: https://github.com/maximilianh/ucscBeacon
+- Python beacon development kit: https://github.com/mcupak/beacon-python
+- Python beacon implementation on top of GA4GH variants API: https://github.com/kozbo/Beacon-on-GA4GH-API
+
+# JavaScript
+- JavaScript beacon development kit: https://github.com/mcupak/beacon-javascript
+
+# Go
+- AppEngine implementation on top of Google Genomics variants API: https://github.com/googlegenomics/beacon-go
