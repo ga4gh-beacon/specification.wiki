@@ -18,4 +18,4 @@ The decision to use 0-based coordinates for the position in the Beacon query was
 
 A: For insertions and deletions exact match is required for a Yes response. More complex mutations (e.g. inversions, duplications) are not yet supported.
 
-Queries for insertions or deletions must be sepcified using ref and alt strings of bases. For insertions and deletions exact match is required for a Yes response. More complex mutations (e.g. inversions, duplications) are not yet supported. 
+Queries for insertions or deletions must be specified using ref and alt strings of bases. For insertions and deletions exact match is required for a __Yes__ response. More complex mutations (e.g. inversions, duplications) are not yet supported. 
