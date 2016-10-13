@@ -11,10 +11,10 @@
 
 # Supporting tools
 - Beaconizer: https://github.com/mcupak/beaconizer
-- Beacon coordinate conversion library: https://github.com/mcupak/genome-coordinates-converter
-- Beacon adapters for various data sources: https://github.com/mcupak/beacon-adapter-api, https://github.com/mcupak/beacon-adapters
 - CLI: https://github.com/mcupak/beacon-cli
 - Client library (Java): https://github.com/mcupak/beacon-client
+- Beacon adapters for various data sources: https://github.com/mcupak/beacon-adapter-api, https://github.com/mcupak/beacon-adapters
+- Beacon coordinate conversion library: https://github.com/mcupak/genome-coordinates-converter
 - Prototype of a compliance suite: https://github.com/mcupak/beacon-compliance
 
 # Beacon implementations
