@@ -10,7 +10,6 @@
 - Beacon of Beacons documentation: http://mcupak.github.io/beacon-of-beacons/
 
 # Supporting tools
-- [Beacon Network](https://github.com/ga4gh/beacon-team/wiki/Beacon-Network)
 - Beaconizer: https://github.com/mcupak/beaconizer
 - Beacon coordinate conversion library: https://github.com/mcupak/genome-coordinates-converter
 - Beacon adapters for various data sources: https://github.com/mcupak/beacon-adapter-api, https://github.com/mcupak/beacon-adapters
