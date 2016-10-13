@@ -1,5 +1,4 @@
 = Table of contents =
-* [[Beacon Network]]
 * [[How to light a Beacon]]
-* [[Developer FAQs]]
 * [[Resources]]
+* [[Developer FAQs]]
