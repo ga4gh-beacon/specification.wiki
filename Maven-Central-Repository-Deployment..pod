@@ -16,7 +16,7 @@ When this is acquired then:
     <server>
       <id>ossrh</id>
       <username>your_sonatype_user</username>
-      <password>your_encrytped_pass wrord</password>
+      <password>your_encrypted_password</password>
       <url>https://oss.sonatype.org/</url>
     </server>
   </servers>
