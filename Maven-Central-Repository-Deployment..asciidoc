@@ -11,6 +11,7 @@ When this is acquired then:
 * Encrypt your sonnatype password command (mvn  --encrypt-master-password) 
 * Edit settings.xml in the project to match your account.
 
+```xml
 <settings>
   <servers>
     <server>
@@ -33,6 +34,7 @@ When this is acquired then:
       </profile>
     </profiles>
 </settings>
+```
 
 * Deploy with mvn  deploy   --settings settings.xml (where settings.xml is the path to your setting.xml)
  
