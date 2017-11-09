@@ -3,3 +3,4 @@
 * [[How to light a Beacon]]
 * [[Logo]]
 * [[Developer FAQs]]
+* [[Maven Central Repository Deployment]]
