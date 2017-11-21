@@ -1,19 +1,18 @@
 # Beacon Project
-- [Beacon Project home](http://ga4gh.org/#/beacon) 
-The Beacon is a driver project within the GA4GH Discovery Workstream which will be fully established in the new year.
+- [Beacon Project](http://ga4gh.org/#/beacon) is a driver project within the GA4GH Discovery Workstream (A group which will be fully established in the new year).
 
 # Beacon Network
 - Beacon [Network](https://beacon-network.org)
 - Beacon Network [API documentation](https://beacon-network.org/#/developers/api/beacon-network)
 - Beacon Network [CLI](https://github.com/mcupak/beacon-network-cli)
 - Beacon Network [client library](https://github.com/mcupak/beacon-network-client) (Java)
-- Beacon of Beacon [BoB](http://mcupak.github.io/beacon-of-beacons/) (predecessor of the Beacon Network, updated March 2016)
+- Beacon of Beacon [BoB](http://mcupak.github.io/beacon-of-beacons/) (predecessor of the Beacon Network, last updated March 2016)
 
 # Supporting tools
 - [Beaconizer](https://github.com/mcupak/beaconizer)
 - [CLI](https://github.com/mcupak/beacon-cli)
 - Client [library](https://github.com/mcupak/beacon-client) (Java) 
-- Beacon Adapters [Link](https://github.com/mcupak/beacon-adapter-api) and [Link](https://github.com/mcupak/beacon-adapters) for various data sources: , 
+- Beacon Adapters [Link](https://github.com/mcupak/beacon-adapter-api) and [Link](https://github.com/mcupak/beacon-adapters) for various data sources
 - Beacon coordinate conversion [Library](https://github.com/mcupak/genome-coordinates-converter)
 - Prototype of a [Compliance Suite](https://github.com/mcupak/beacon-compliance)
 
