@@ -3,6 +3,7 @@
 The Beacon is a driver project within the GA4GH Discovery Workstream which will be fully established in the new year.
 
 # Beacon Network
+### Search across the worlds public Beacons. 
 - Beacon Network service: https://beacon-network.org
 - Beacon Network [API documentation](https://beacon-network.org/#/developers/api/beacon-network)
 - Beacon Network [CLI](https://github.com/mcupak/beacon-network-cli)
@@ -13,9 +14,9 @@ The Beacon is a driver project within the GA4GH Discovery Workstream which will 
 - [Beaconizer](https://github.com/mcupak/beaconizer)
 - [CLI](https://github.com/mcupak/beacon-cli)
 - Client [library](https://github.com/mcupak/beacon-client) (Java) 
-- Beacon adapters for various data sources: https://github.com/mcupak/beacon-adapter-api, https://github.com/mcupak/beacon-adapters
-- Beacon coordinate conversion library: https://github.com/mcupak/genome-coordinates-converter
-- Prototype of a compliance suite: https://github.com/mcupak/beacon-compliance
+- Beacon [adapters](https://github.com/mcupak/beacon-adapter-api) also [here](https://github.com/mcupak/beacon-adapters) for various data sources: , 
+- Beacon coordinate conversion [library](https://github.com/mcupak/genome-coordinates-converter]
+- Prototype of a [compliance suite](https://github.com/mcupak/beacon-compliance)
 
 # Beacon implementations
 ## Java
