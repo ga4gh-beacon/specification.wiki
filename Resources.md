@@ -1,5 +1,5 @@
 # Beacon Project
-- [Beacon Project home](http://ga4gh.org/#/beacon)
+- [Beacon Project home](http://ga4gh.org/#/beacon) The Beacon is a driver project within the GA4GH Discovery Workstream. This group will be fully established in the new year.
 
 # Beacon Network
 - Beacon Network service: https://beacon-network.org
