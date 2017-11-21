@@ -6,8 +6,8 @@ The Beacon is a driver project within the GA4GH Discovery Workstream which will 
 - Beacon Network service: https://beacon-network.org
 - Beacon Network [API documentation](https://beacon-network.org/#/developers/api/beacon-network)
 - Beacon Network [CLI](https://github.com/mcupak/beacon-network-cli)
-- Beacon Network client library (Java): https://github.com/mcupak/beacon-network-client
-- Beacon of Beacons (predecessor of the Beacon Network, updated March 2016): http://mcupak.github.io/beacon-of-beacons/
+- Beacon Network [client library](https://github.com/mcupak/beacon-network-client) (Java)
+- Beacon of Beacon [BoB](http://mcupak.github.io/beacon-of-beacons/) (predecessor of the Beacon Network, updated March 2016)
 
 # Supporting tools
 - Beaconizer: https://github.com/mcupak/beaconizer
