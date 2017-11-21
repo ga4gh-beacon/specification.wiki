@@ -4,3 +4,4 @@ If you are a data steward, please consider lighting a Beacon. There are three op
 * Managed solutions (easiest): use an implementation of Beacon that is implemented and maintained by a third-party
 
 Please contact us for support in lighting a Beacon: info@beacon-network.org
+There is further discussion on this group: https://groups.google.com/forum/#!forum/ga4gh-beacon-network
