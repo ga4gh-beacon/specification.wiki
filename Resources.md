@@ -1,5 +1,5 @@
 # Beacon Project
-- is an [ELIXIR](https://www.elixir-europe.org/about-us/implementation-studies/beacons) driver project within the GA4GH [Discovery Workstream](https://www.ga4gh.org/howwework/workstreams/discovery-vision-statement.html).
+The Beacon Project is an [ELIXIR](https://www.elixir-europe.org/about-us/implementation-studies/beacons) driver project within the GA4GH [Discovery Workstream](https://www.ga4gh.org/howwework/workstreams/discovery-vision-statement.html).
 
 # Beacon Network
 - Beacon [Network](https://beacon-network.org)
@@ -9,10 +9,10 @@
 - Beacon of Beacon [BoB](http://mcupak.github.io/beacon-of-beacons/) (predecessor of the Beacon Network, last updated March 2016)
 
 # Supporting tools
-- [Beaconizer](https://github.com/mcupak/beaconizer)
-- [CLI](https://github.com/mcupak/beacon-cli)
-- Client [library](https://github.com/mcupak/beacon-client) (Java) 
 - Beacon Adapters [Link](https://github.com/mcupak/beacon-adapter-api) and [Link](https://github.com/mcupak/beacon-adapters) for various data sources
+- [Beaconizer](https://github.com/mcupak/beaconizer) Makes Beacon adapters available through a common rest-api.
+- Java Command Line Interface [CLI](https://github.com/mcupak/beacon-cli) 
+- Java Client [library](https://github.com/mcupak/beacon-client)
 - Beacon coordinate conversion [Library](https://github.com/mcupak/genome-coordinates-converter)
 - Prototype of a [Compliance Suite](https://github.com/mcupak/beacon-compliance)
 
