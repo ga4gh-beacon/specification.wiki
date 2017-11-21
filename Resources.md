@@ -35,3 +35,8 @@ The Beacon is a driver project within the GA4GH Discovery Workstream which will 
 
 ## Go
 - Google Genomics beacon implementation: https://github.com/googlegenomics/beacon-go
+
+## Containers
+- ELIXIR: https://hub.docker.com/r/egacrg/beacon/
+- UCSC https://github.com/labbcb/docker-ga4gh-beacon
+- EIPM https://hub.docker.com/r/eipm/beacon/
