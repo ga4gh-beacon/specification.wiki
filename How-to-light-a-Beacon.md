@@ -3,4 +3,4 @@ If you are a data steward, please consider lighting a Beacon. There are three op
 * Reference impementation (easier): use a free to download and install implementation of Beacon, which you host on your network or on a cloud instance you own 
 * Managed solutions (easiest): use an implementation of Beacon that is implemented and maintained by a third-party
 
-Please contact us for support in lighting a Beacon. 
+Please contact us for support in lighting a Beacon: info@beacon-network.org
