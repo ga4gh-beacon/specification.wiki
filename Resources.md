@@ -15,14 +15,14 @@ The Beacon is a driver project within the GA4GH Discovery Workstream which will 
 - [CLI](https://github.com/mcupak/beacon-cli)
 - Client [library](https://github.com/mcupak/beacon-client) (Java) 
 - Beacon [adapters](https://github.com/mcupak/beacon-adapter-api) also [here](https://github.com/mcupak/beacon-adapters) for various data sources: , 
-- Beacon coordinate conversion [library](https://github.com/mcupak/genome-coordinates-converter]
+- Beacon coordinate conversion [library](https://github.com/mcupak/genome-coordinates-converter)
 - Prototype of a [compliance suite](https://github.com/mcupak/beacon-compliance)
 
 # Beacon implementations
 ## Java
-- Java beacon development kit: https://github.com/mcupak/beacon-java
-- Elixir beacon implementation: https://github.com/elixirhub/human-data-beacon
-- CNAG beacon implementation: https://github.com/prota/cnag-beacon
+- Java beacon [development kit](https://github.com/mcupak/beacon-java)
+- Elixir beacon [implementation](https://github.com/elixirhub/human-data-beacon)
+- CNAG beacon [implementation](https://github.com/prota/cnag-beacon)
 
 ## Python
 - Python beacon development kit: https://github.com/mcupak/beacon-python
