@@ -1,5 +1,5 @@
 # Beacon Project
-- [Beacon Project](http://ga4gh.org/#/beacon) is an [ELIXIR](https://www.elixir-europe.org/about-us/implementation-studies/beacons) driver project within the GA4GH Discovery Workstream (A group which will be fully established in the new year).
+- is an [ELIXIR](https://www.elixir-europe.org/about-us/implementation-studies/beacons) driver project within the GA4GH [Discovery Workstream](https://www.ga4gh.org/howwework/workstreams/discovery-vision-statement.html).
 
 # Beacon Network
 - Beacon [Network](https://beacon-network.org)
