@@ -6,7 +6,7 @@
 - Beacon Network API documentation: https://beacon-network.org/#/developers/api/beacon-network
 - Beacon Network CLI: https://github.com/mcupak/beacon-network-cli
 - Beacon Network client library (Java): https://github.com/mcupak/beacon-network-client
-- Beacon of Beacons (predecessor of the Beacon Network): https://github.com/mcupak/beacon-of-beacons
+- Beacon of Beacons (predecessor of the Beacon Network, updated March 2016): https://github.com/mcupak/beacon-of-beacons
 - Beacon of Beacons documentation: http://mcupak.github.io/beacon-of-beacons/
 
 # Supporting tools
