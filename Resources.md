@@ -15,6 +15,7 @@ The Beacon Project is an [ELIXIR](https://www.elixir-europe.org/about-us/impleme
 - Java Client [library](https://github.com/mcupak/beacon-client)
 - Beacon coordinate conversion [Library](https://github.com/mcupak/genome-coordinates-converter)
 - Prototype of a [Compliance Suite](https://github.com/mcupak/beacon-compliance)
+- [Beacon+](http://beacon.progenetix.org) implementation for feature testing, against GA4GH schema compatible datasets ([sample data](https://github.com/progenetix/arraymap2ga4gh), [UI](https://github.com/progenetix/beaconplus-ui) & [Perl based server](https://github.com/progenetix/beaconplus-server) available)
 
 # Beacon implementations
 ## Java
