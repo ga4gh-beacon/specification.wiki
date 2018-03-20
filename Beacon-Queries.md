@@ -34,11 +34,11 @@ VPOS is in the interval  [ start[0], start[1] ]
 VEND  is in the interval [ end[0], end[1] ]
 
 Legend for graphics
-* ?????
+* `?????`
     - bases corresponding to VPOS interval of the example query
-* ?????
+* `?????`
     - bases corresponding to VEND interval of the example query
-* \-----
+* `-----`
     - bases corresponding to the genome variant being matched
 
 Basic query: DEL;Start=[15,21];End=[45,53]
