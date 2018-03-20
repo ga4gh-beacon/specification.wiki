@@ -1,6 +1,7 @@
 = Table of contents =
 * [[Resources]]
 * [[How to light a Beacon]]
+* [[Beacon Queries]]
 * [[Logo]]
 * [[Developer FAQs]]
 * [[Maven Central Repository Deployment]]
