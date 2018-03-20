@@ -19,8 +19,10 @@ In the case of a range query which tries to identify variants with possible diff
 The following discussion will address point 2, and how it can be addressed through use of Query Ranges for start (and optional end) positions of variants of interest.
 Point 1, Variant Position Intervals, is in the GA4GH schema e.g. addressed through the cipos, ciend attributes, derived from their representation in the VCF INFO field. This is not part of this specific discussion.
 
-
-Genome Range Matches
+
+#### Genome Range Matches
+
+
 Matching genome ranges when querying for variants requires the logical definition of how overlaps of the Query Ranges with variants are handled.
 In this proposal, 
 “start” is a list representation of the current single integer  BeaconAlleleRequest.start attribute. 
@@ -41,11 +43,14 @@ Legend for graphics
 * `-----`
     - bases corresponding to the genome variant being matched
 
-Basic query: DEL;Start=[15,21];End=[45,53]
+
+Basic query: DEL;startMin=15,startMax=21;endMin=45,endMax=53
 Beacon request:
-   start: [15,21]
-   end: [45,53]
-   variant_type: “DEL”
+```
+   { startMin: 15, startMax: 21 }
+   { endMin: 45, endMax: 53 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
               ???????                      ?????????
@@ -78,11 +83,12 @@ Generally, “matchtype” represents an abstract - but frequently used - logica
 
 Match Examples (against a genome of length 1000):
 
-Basic query: DEL;Start=20;End=45
 Beacon request:
-   start: [20,20]
-   end: [45,45]
-   variant_type: “DEL”
+```
+   { startMin: 20, startMax: 20 }
+   { endMin: 45, endMax: 45 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++?-----------------------?++++++++++++++++++++=>
 ```
@@ -90,9 +96,11 @@ Interpretation: We are looking for a deletion DEL from position 20 and 45. Since
 
 Basic query: DEL;Start=20;END=45,any
 Beacon request:
-   start: [0,45]
-   end: [20,1000]
-   variant_type: “DEL”
+```
+   { startMin: 0, startMax: 45 }
+   { endMin: 20, endMax: 1000 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????????????????????????????
@@ -114,9 +122,11 @@ end[20,1000]: matches from first base of region to the end of the genome
 
 Basic query: DEL;Start=20;END=45,complete
 Beacon request:
-   start: [0,20]
-   end: [45,1000]
-   variant_type: “DEL”
+```
+   { startMin: 0, startMax: 20 }
+   { endMin: 45, endMax: 1000 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????                       ?????????????????????=>
@@ -132,9 +142,9 @@ Interpretation: We allow deletions to start before or including the start positi
 
 Basic query: DEL;Start=20;END=45,exact
 Beacon request:
-   start: [20,20]
-   end: [45,45]
-   variant_type: “DEL”
+   { startMin: 20, startMax: 20 }
+   { endMin: 45, endMax: 45 }
+   { variantType: DEL }
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?                       ?
@@ -150,9 +160,11 @@ This would be the default interpretation (however, for structural variants the m
 
 Basic query: DEL;Start=20;END=45,rightopen
 Beacon request:
-   start: [20,20]
-   end: [45,1000]
-   variant_type: “DEL”
+```
+   { startMin: 20, startMax: 20 }
+   { endMin: 45, endMax: 1000 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?                       ?????????????????????=>
@@ -169,9 +181,11 @@ Interpretation: We require deletions to start at the start position and cover th
 If no END is specified, this will lead to a simple one sided match:
 Basic query: DEL;Start=20,rightopen
 Beacon request:
-   start: [20,20]
-   end: [20,1000]
-   variant_type: “DEL”
+```
+   { startMin: 20, startMax: 20 }
+   { endMin: 20, endMax: 1000 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?????????????????????????????????????????????=>
@@ -186,9 +200,11 @@ Matched variants:
 
 Basic query: DEL;Start=20;END=45,leftopen
 Beacon request:
-   start: [0,20]
-   end: [45,45]
-   variant_type: “DEL”
+```
+   { startMin: 0, startMax: 20 }
+   { endMin: 45, endMax: 45 }
+   { variantType: DEL }
+```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????                       ?
