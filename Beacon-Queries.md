@@ -48,7 +48,7 @@ The server will return all matches for variant V, where
     - bases corresponding to the genome variant being matched
 
 
-#### Deletion which starts somewhere between positions 15 and 21, and ends between 45 and 53 \
+#### Deletion which starts somewhere between positions 15 and 21, and ends between 45 and 53
 **Beacon request**
 ```
    { startMin: 15, startMax: 21, endMin: 45, endMax: 53, variantType: DEL }
@@ -86,7 +86,7 @@ Query Ranges can be used to accommodate for all “matchtype” options, includi
 The following examples will demonstrate the interpolation of logical matchtypes into start and end ranges. No “matchtype” parameter is being sent to the server; the interpolation has to be provided through the interface logic.
 Generally, “matchtype” represents an abstract - but frequently used - logical construct which is only applied here to demonstrate different query types. 
 
-### Match Examples (against a genome of length _MAXBASE_):
+### Match Examples (against a genome of length \_MAXBASE\_):
 
 #### Right-open query for any match between 20 and 45, but not including a position <20
 **Beacon request**
@@ -108,7 +108,7 @@ Generally, “matchtype” represents an abstract - but frequently used - logica
 
 **Interpretation** Any type of overlap with the basic DEL 20-45 is returned. This condition becomes true for any deletion DEL that starts between position 0 and the end of the region (45), and ends anywhere between the start of the region (20) and the end of the genome (1000). These conditions are emulated through providing 
 * 0,45: matches from genome start (0) to  last base of the region (45)
-* 20,_MAXBASE_: matches from first base of region to the end of the reference
+* 20,\_MAXBASE\_: matches from first base of region to the end of the reference
 
 
 #### Complete coverage of a region (20-45)
