@@ -81,24 +81,16 @@ Query Ranges can be used to accommodate for all “matchtype” options, includi
 The following examples will demonstrate the interpolation of logical matchtypes into start and end ranges. No “matchtype” parameter is being sent to the server; the interpolation has to be provided through the interface logic.
 Generally, “matchtype” represents an abstract - but frequently used - logical construct which is only applied here to demonstrate different query types. 
 
-Match Examples (against a genome of length 1000):
+Match Examples (against a genome of length __NAX_BASE__):
 
-Beacon request:
-```
-   { startMin: 20, startMax: 20 }
-   { endMin: 45, endMax: 45 }
-   { variantType: DEL }
-```
-```
-+++++++++++++++++++?-----------------------?++++++++++++++++++++=>
-```
-Interpretation: We are looking for a deletion DEL from position 20 and 45. Since no matchtype is provided, the interpretation is as in the “exact” match.
+
+
 
 Basic query: DEL;Start=20;END=45,any
 Beacon request:
 ```
    { startMin: 0, startMax: 45 }
-   { endMin: 20, endMax: 1000 }
+   { endMin: 20, endMax: __NAX_BASE__ }
    { variantType: DEL }
 ```
 ```
@@ -120,18 +112,15 @@ end[20,1000]: matches from first base of region to the end of the genome
 
 
 
-Basic query: DEL;Start=20;END=45,complete
+Basic query: DEL; Start=20; END=45, complete coverage
 Beacon request:
 ```
-   { startMin: 0, startMax: 20 }
-   { endMin: 45, endMax: 1000 }
-   { variantType: DEL }
+   { startMin: 0, startMax: 20, endMin: 45, endMax: __NAX_BASE__, variantType: DEL }
 ```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????                       ?????????????????????=>
 ```
-
 Matched variants:
 ```
 --------------------------------------------------------------++=>
@@ -142,9 +131,11 @@ Interpretation: We allow deletions to start before or including the start positi
 
 Basic query: DEL;Start=20;END=45,exact
 Beacon request:
-   { startMin: 20, startMax: 20 }
-   { endMin: 45, endMax: 45 }
-   { variantType: DEL }
+```
+  { startMin: 20, startMax: 20, endMin: 45, endMax: 45, variantType: DEL }
+  OR
+  { start: 20, end: 45, variantType: DEL }
+
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?                       ?
@@ -158,12 +149,10 @@ Matched variants (only one possibility):
 Interpretation: We want an exact match, i.e. the service should only return data that falls exactly into the range [20, 45]. 
 This would be the default interpretation (however, for structural variants the main query interists will be for the “any” or “complete” types)..  
 
-Basic query: DEL;Start=20;END=45,rightopen
+Basic query: DEL; Start=20; END=45; right open
 Beacon request:
 ```
-   { startMin: 20, startMax: 20 }
-   { endMin: 45, endMax: 1000 }
-   { variantType: DEL }
+   { startMin: 20, startMax: 20, endMin: 45, endMax: __NAX_BASE__, variantType: DEL }
 ```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
@@ -179,12 +168,10 @@ Matched variants:
 Interpretation: We require deletions to start at the start position and cover the whole range until the end position. They can end at or after the end position.
 
 If no END is specified, this will lead to a simple one sided match:
-Basic query: DEL;Start=20,rightopen
+Basic query: DEL; Start=20, right open
 Beacon request:
 ```
-   { startMin: 20, startMax: 20 }
-   { endMin: 20, endMax: 1000 }
-   { variantType: DEL }
+   { startMin: 20, startMax: 20, endMin: 20, endMax: __NAX_BASE__, variantType: DEL }
 ```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
@@ -197,7 +184,6 @@ Matched variants:
 +++++++++++++++++++------+++++++++++++++++++++++++++++++++++++++=>
 ```
 
-
 Basic query: DEL;Start=20;END=45,leftopen
 Beacon request:
 ```
