@@ -43,13 +43,17 @@ Beacon request:
    start: [15,21]
    end: [45,53]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
               ???????                      ?????????
+```
 Interpretation: Direct submission of ranges in which VPOS and  VEND have to occur.  
 Matched variants:
+```
 ++++++++++++++++----------------------------++++++++++++++++++++=>
 +++++++++++++++-------------------------------------++++++++++++=>
 ++++++++++++++++++++------------------------++++++++++++++++++++=>
+```
 
 Logical ranges and their interpolation into query ranges
 
