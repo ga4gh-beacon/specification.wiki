@@ -73,12 +73,6 @@ Query Ranges can be used to accommodate for all “matchtype” options, includi
 The following examples will demonstrate the interpolation of logical matchtypes into start and end ranges. No “matchtype” parameter is being sent to the server; the interpolation has to be provided through the interface logic.
 Generally, “matchtype” represents an abstract - but frequently used - logical construct which is only applied here to demonstrate different query types. 
 
-
-
-
-
-
-
 Match Examples (against a genome of length 1000):
 
 Basic query: DEL;Start=20;End=45
@@ -86,7 +80,9 @@ Beacon request:
    start: [20,20]
    end: [45,45]
    variant_type: “DEL”
+```
 +++++++++++++++++++?-----------------------?++++++++++++++++++++=>
+```
 Interpretation: We are looking for a deletion DEL from position 20 and 45. Since no matchtype is provided, the interpretation is as in the “exact” match.
 
 Basic query: DEL;Start=20;END=45,any
@@ -94,6 +90,7 @@ Beacon request:
    start: [0,45]
    end: [20,1000]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????????????????????????????
                    ?????????????????????????????????????????????=>
@@ -102,6 +99,8 @@ Matched variants:
 --------------------------------------------------------------++=>
 +++++++++++++++++++-++++++++++++++++++++++++++++++++++++++++++++=>
 ++++++++++++++++++++++++++++++++++++++++--++++++++++++++++++++++=>
+```
+
 Interpretation: Any type of overlap with the basic DEL 20-45 is returned. This condition becomes true for any deletion DEL that starts between position 0 and the end of the region (45), and ends anywhere between the start of the region (20) and the end of the genome (1000). These conditions are emulated through providing 
 start[0,45]: matches from genome start (0) to  last base of the region (45)
 end[20,1000]: matches from first base of region to the end of the genome
@@ -113,11 +112,14 @@ Beacon request:
    start: [0,20]
    end: [45,1000]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????                       ?????????????????????=>
 Matched variants:
 --------------------------------------------------------------++=>
 +++++++++++++++++++----------------------------+++++++++++++++++=>
+```
+
 Interpretation: We allow deletions to start before or including the start position and end including or after the end position. Note that the deletion needs to be completely within the defined window [20, 45], and therefore needs to have a minimal length of 25.
 
 Basic query: DEL;Start=20;END=45,exact
@@ -125,25 +127,28 @@ Beacon request:
    start: [20,20]
    end: [45,45]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?                       ?
 Matched variants (only one possibility):
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
+```
+
 Interpretation: We want an exact match, i.e. the service should only return data that falls exactly into the range [20, 45]. 
 This would be the default interpretation (however, for structural variants the main query interists will be for the “any” or “complete” types)..  
 
-
-
 Basic query: DEL;Start=20;END=45,rightopen
 Beacon request:
    start: [20,20]
    end: [45,1000]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?                       ?????????????????????=>
 Matched variants:
 +++++++++++++++++++---------------------------------------------=>
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
+```
 
 Interpretation: We require deletions to start at the start position and cover the whole range until the end position. They can end at or after the end position.
 
@@ -153,12 +158,13 @@ Beacon request:
    start: [20,20]
    end: [20,1000]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
                    ?????????????????????????????????????????????=>
 Matched variants:
 +++++++++++++++++++---------------------------------------------=>
 +++++++++++++++++++------+++++++++++++++++++++++++++++++++++++++=>
-
+```
 
 
 Basic query: DEL;Start=20;END=45,leftopen
@@ -166,13 +172,15 @@ Beacon request:
    start: [0,20]
    end: [45,45]
    variant_type: “DEL”
+```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 ????????????????????                       ?
 Matched variants:
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
 --------------------------------------------++++++++++++++++++++=>
-Interpretation: We allow deletions to start at or before the start position. They end at the end position.
+```
 
+Interpretation: We allow deletions to start at or before the start position. They end at the end position.
 
 
 Interpretation of CIPOS,CIEND parameters provided in the variant set:
