@@ -6,9 +6,9 @@ Precise variants are such with annotated sequences of 1....n length, and bases o
 
 The adoption of
 
-* variantType
-* startMin, startMax
-* endMin, endMax
+* ```variantType```
+* ```startMin```, ```startMax```
+* ```endMin```, ```endMax```
 
 into the Beacon v0.4 release enabled the execution of 
 
@@ -16,7 +16,7 @@ into the Beacon v0.4 release enabled the execution of
 * fuzzy position matching
 * arbitrary sequence variants (though limited through supported & documented vocabularies)
 
-Introduction
+## Introduction
 
 While, based on reference genome coordinates, base specific genome variations can be described by a combination of a single genome position together with reference and alternate base(s), structural genome variants are described through the coordinates of the variants’ start and end positions, together with the variants’ types.
 
@@ -65,7 +65,7 @@ The server will return all matches for variant V, where
 ++++++++++++++++++++------------------------++++++++++++++++++++=>
 ```
 
-Logical ranges and their interpolation into query ranges
+### Logical ranges and their interpolation into query ranges
 
 In practical applications, sometimes  “match types” are being used. Understanding of these logical types and their application is helpful for understanding range match queries and their interpolation into specific query attributes.
 
