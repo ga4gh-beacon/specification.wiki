@@ -47,23 +47,30 @@ The server will return all matches for variant V, where
 * `-----`
     - bases corresponding to the genome variant being matched
 
-
-#### Deletion which starts somewhere between positions 15 and 21, and ends between 45 and 53
+#### Real world example: "Focal" deletion involving the _CDNN2A/B_ locus (GRCh38)
 **Beacon request**
 ```
-   { startMin: 15, startMax: 21, endMin: 45, endMax: 53, variantType: DEL }
+{
+  startMin: 19500000,
+  startMax: 21975098,
+  endMin: 21967753,
+  endMax: 24500000,
+  variantType: DEL
+}
 ```
 ```
 +++++++++++++++++++-------------------------++++++++++++++++++++=>
-              ???????                      ?????????
+       ????????????????????????????????????
+                     ??????????????????????????????????????
 ```
-**Interpretation** Direct submission of ranges in which the start and end of the variants have to occur for creating a match.  
 **Matched variants**
 ```
-++++++++++++++++----------------------------++++++++++++++++++++=>
-+++++++++++++++-------------------------------------++++++++++++=>
-++++++++++++++++++++------------------------++++++++++++++++++++=>
+++++++++++----------------------------------------------++++++++=>
+++++++++++++++++++++++++++++++++++----++++++++++++++++++++++++++=>
+++++++++++++++++++++++++++++++++++++++++------------------++++++=>
 ```
+**Interpretation** The query matches all variants which have an overlap with the _CDKN2A/B_ CDR, but do not extend beyond the `startMin` or `endMax` positions. The base representations are symbolic in this case; the following examples use "countable" base symbols. 
+
 
 ### Logical ranges and their interpolation into query ranges
 
