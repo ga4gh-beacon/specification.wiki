@@ -1,4 +1,3 @@
-= Table of contents =
 * [[Resources]]
 * [[How to light a Beacon]]
 * "Future enhancements and development ideas":https://github.com/ga4gh-beacon/specification/wiki/Future-enhancements-and-development-ideas 
