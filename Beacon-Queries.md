@@ -1,8 +1,22 @@
 # Coordinate use for Beacon Queries
 
+## Coordinate system
+
+The coordinate system that should be used throughout GA4GH standards is 0-based half open. So in a sequence of
+
+```
+ACCGTCGA
+```
+... the exact match for GTC would be
+```
+start: 4,
+end: 7
+```
+... due to interbase coordinates.
+
 ## Precise Variants
 
-Precise variants are such with annotated sequences of 1....n length, and bases of [ATCGN] for the `referenceBases` and `alternateBases` attributes (N for "not specified").
+Precise variants are such with annotated sequences of 0....n length, and bases of [ATCGN] for the `referenceBases` and `alternateBases` attributes (N for "not specified").
 
 ## Range Queries and Structural Variants
 
